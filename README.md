@@ -8,8 +8,7 @@ Two Jupyter notebooks, one co-written with ChatGPT and one with Claude, that cle
 |---|---|
 | `25031157_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
 | `25031157_claude.ipynb` | Claude-built classifier pipeline |
-| `MLNN_assignment_data_2026A.xlsx` | The dataset |
-| `requirements.txt` | Python dependencies |
+
 
 ## What the code does
 
